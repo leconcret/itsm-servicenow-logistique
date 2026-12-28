@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fichier de test FICTIF. L'esperluette non échappée ci-dessous reproduit la cause racine du problème PRB-A. -->
+<Declaration>
+  <NumeroDossier>TR-2026-1182</NumeroDossier>
+  <NomExpediteur>Cacao Export & Fils</NomExpediteur>
+  <Regime>IM4</Regime>
+</Declaration>

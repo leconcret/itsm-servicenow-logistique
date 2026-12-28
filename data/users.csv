@@ -1,0 +1,11 @@
+user_name,first_name,last_name,email,department_label,title,role_a_attribuer
+aya.kouame,Aya,Kouamé,aya.kouame@transitci.example,Opérations Transit,Déclarante en douane,utilisateur
+yao.nguessan,Yao,N'Guessan,yao.nguessan@transitci.example,Opérations Transit,Chef de quai,utilisateur
+mariam.traore,Mariam,Traoré,mariam.traore@transitci.example,Facturation,Comptable clients,utilisateur
+koffi.bamba,Koffi,Bamba,koffi.bamba@transitci.example,Service Client,Chargé de clientèle,utilisateur
+awa.diallo,Awa,Diallo,awa.diallo@transitci.example,Opérations Transit,Agent de suivi conteneurs,utilisateur
+serge.kone,Serge,Koné,serge.kone@transitci.example,Direction,Directeur des opérations,utilisateur VIP
+ines.ouattara,Inès,Ouattara,ines.ouattara@transitci.example,DSI,Technicienne support N1,agent N1 (itil)
+jean.akissi,Jean,Akissi,jean.akissi@transitci.example,DSI,Analyste support applicatif N2,agent N2 (itil)
+fatou.coulibaly,Fatou,Coulibaly,fatou.coulibaly@transitci.example,DSI,Administratrice base de données,agent infra (itil)
+paul.yapi,Paul,Yapi,paul.yapi@transitci.example,DSI,Problem manager,"gestionnaire problèmes (itil, problem_manager)"

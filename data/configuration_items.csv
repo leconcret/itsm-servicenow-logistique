@@ -1,0 +1,9 @@
+table,name,short_description,statut
+cmdb_ci_service,TransitTrack,"Service métier : suivi des dossiers de transit, de l'arrivée navire à la livraison client",Opérationnel
+cmdb_ci_appl,TT-Dossiers-Transit,Module de création et suivi des dossiers de transit (PHP),Opérationnel
+cmdb_ci_appl,TT-Douane-Interface,"Interface d'échange des déclarations avec le système douanier (Python, flux XML nocturne)",Opérationnel
+cmdb_ci_appl,TT-Suivi-Conteneurs,Mise à jour des statuts conteneurs à partir du flux du terminal portuaire,Opérationnel
+cmdb_ci_appl,TT-Facturation,Génération des factures et proformas PDF,Opérationnel
+cmdb_ci_appl,TT-Portail-Client,Portail web où les clients suivent leurs dossiers,Opérationnel
+cmdb_ci_linux_server,srv-tt-app01,Serveur applicatif Apache/PHP + tâches cron Python,Opérationnel
+cmdb_ci_linux_server,srv-tt-db01,Serveur MySQL 8 de TransitTrack,Opérationnel

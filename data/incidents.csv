@@ -1,0 +1,31 @@
+short_description,description,caller_id,category,impact,urgency,assignment_group,cmdb_ci,business_service,contact_type,u_pattern_note
+[TT] Déclarations du jour non transmises à la douane,Le flux de 02h00 n'a rien envoyé. 14 déclarations restent au statut 'En attente d'envoi'. Les clients attendent leur bon à enlever.,Aya Kouamé,software,1,1,Support Applicatif N2 - TransitTrack,TT-Douane-Interface,TransitTrack,phone,A
+[TT] Statut 'En attente d'envoi' bloqué sur les déclarations,Depuis ce matin les déclarations saisies hier soir ne passent pas au statut 'Transmise'.,Yao N'Guessan,software,2,1,Support Applicatif N1,TT-Douane-Interface,TransitTrack,email,A
+[TT] Erreur XML lors de l'envoi des déclarations,Le journal de l'interface affiche 'Invalid character in element NomExpediteur'.,Mariam Traoré,software,2,2,Support Applicatif N2 - TransitTrack,TT-Douane-Interface,TransitTrack,self-service,A
+[TT] Flux douane : 3 déclarations rejetées pour caractères spéciaux,Les déclarations dont le nom de l'expéditeur contient une apostrophe ou un accent sont rejetées.,Koffi Bamba,software,2,2,Support Applicatif N2 - TransitTrack,TT-Douane-Interface,TransitTrack,walk-in,A
+[TT] Bon à enlever non reçu pour le dossier TR-2026-1182,"Le client relance, la déclaration n'a jamais été transmise.",Awa Diallo,inquiry,3,2,Support Applicatif N1,TT-Douane-Interface,TransitTrack,phone,A
+[TT] Statuts conteneurs non mis à jour depuis 6h,Les conteneurs du navire MSC ALINA restent 'En mer' alors qu'ils sont débarqués.,Aya Kouamé,software,2,1,Support Applicatif N2 - TransitTrack,TT-Suivi-Conteneurs,TransitTrack,email,B
+[TT] Conteneur MSKU7731024 affiché 'En mer' alors qu'il est au terminal,Le client voit un statut faux sur le portail.,Yao N'Guessan,software,3,2,Support Applicatif N1,TT-Suivi-Conteneurs,TransitTrack,self-service,B
+[TT] Tâche cron de synchronisation terminal en échec,Le cron sync_terminal.py se termine avec 'Lock wait timeout exceeded'.,Mariam Traoré,database,2,2,Infrastructure et Bases de données,srv-tt-db01,TransitTrack,walk-in,B
+[TT] Lenteur forte du suivi conteneurs entre 06h et 07h,Écran de suivi > 30 s pendant la synchronisation.,Koffi Bamba,software,2,3,Support Applicatif N2 - TransitTrack,TT-Suivi-Conteneurs,TransitTrack,phone,B
+[TT] Génération des factures PDF en timeout,Clôture mensuelle : le lot de 420 factures s'arrête après 60 s.,Awa Diallo,software,2,1,Support Applicatif N2 - TransitTrack,TT-Facturation,TransitTrack,email,C
+[TT] Facture client vide (0 ligne) dans le PDF,Le PDF de la facture FA-2026-5521 est généré sans ligne.,Aya Kouamé,software,3,2,Support Applicatif N1,TT-Facturation,TransitTrack,self-service,C
+[TT] Impossible d'éditer les proformas,Message 'Maximum execution time of 60 seconds exceeded'.,Yao N'Guessan,software,2,2,Support Applicatif N2 - TransitTrack,TT-Facturation,TransitTrack,walk-in,C
+[TT] Mot de passe oublié - portail interne,L'utilisatrice ne peut plus se connecter à TransitTrack.,Mariam Traoré,inquiry,3,3,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,phone,
+[TT] Compte utilisateur verrouillé après 5 tentatives,"Compte bloqué, besoin urgent pour un dédouanement.",Koffi Bamba,inquiry,3,2,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,email,
+[TT] Application TransitTrack inaccessible (erreur 502),Plus personne ne peut ouvrir l'application depuis 08h15.,Awa Diallo,software,1,1,Infrastructure et Bases de données,srv-tt-app01,TransitTrack,self-service,
+[TT] Portail client : page de connexion blanche,Les clients signalent une page vide sur le portail.,Aya Kouamé,software,2,2,Support Applicatif N2 - TransitTrack,TT-Portail-Client,TransitTrack,walk-in,
+[TT] Export Excel des dossiers ne fonctionne plus,Le bouton 'Exporter' télécharge un fichier corrompu.,Yao N'Guessan,software,3,3,Support Applicatif N2 - TransitTrack,TT-Dossiers-Transit,TransitTrack,phone,
+[TT] Droits insuffisants pour clôturer un dossier,Le chef de quai ne voit pas le bouton 'Clôturer'.,Mariam Traoré,inquiry,3,2,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,email,
+[TT] Doublon de dossier créé automatiquement,Le dossier TR-2026-1240 apparaît deux fois.,Koffi Bamba,software,3,3,Support Applicatif N2 - TransitTrack,TT-Dossiers-Transit,TransitTrack,self-service,
+[TT] Espace disque à 95 % sur srv-tt-db01,"Alerte supervision, croissance des journaux binaires MySQL.",Awa Diallo,database,2,2,Infrastructure et Bases de données,srv-tt-db01,TransitTrack,walk-in,
+[TT] Sauvegarde MySQL de la nuit en échec,Le script de sauvegarde a retourné un code 2.,Aya Kouamé,database,2,2,Infrastructure et Bases de données,srv-tt-db01,TransitTrack,phone,
+[TT] Imprimante des bons de livraison ne répond plus,"Quai 3, impression impossible depuis TransitTrack.",Yao N'Guessan,hardware,3,2,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,email,
+[TT] Montant TVA incorrect sur facture,Le taux appliqué est 0 % au lieu de 18 %.,Mariam Traoré,software,2,2,Support Applicatif N2 - TransitTrack,TT-Facturation,TransitTrack,self-service,
+[TT] Notification e-mail client non envoyée,Les clients ne reçoivent plus l'e-mail 'Marchandise disponible'.,Koffi Bamba,software,3,2,Support Applicatif N2 - TransitTrack,TT-Portail-Client,TransitTrack,walk-in,
+[TT] Demande : ajout d'un nouvel utilisateur au service Facturation,Nouvelle comptable arrivée lundi.,Awa Diallo,inquiry,3,3,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,phone,
+[TT] Recherche par numéro de BL très lente,Plus de 20 s pour retrouver un dossier par BL.,Aya Kouamé,database,3,2,Infrastructure et Bases de données,srv-tt-db01,TransitTrack,email,
+[TT] Pièce jointe scannée trop lourde refusée,Upload refusé au-delà de 2 Mo.,Yao N'Guessan,software,3,3,Support Applicatif N1,TT-Dossiers-Transit,TransitTrack,self-service,
+[TT] Directeur : tableau de bord opérations vide,Le directeur des opérations ne voit aucun chiffre ce matin.,Serge Koné,software,2,1,Support Applicatif N2 - TransitTrack,TT-Dossiers-Transit,TransitTrack,walk-in,
+[TT] Date d'arrivée navire erronée sur le portail,ETA affichée au 01/01/1970.,Koffi Bamba,software,3,2,Support Applicatif N2 - TransitTrack,TT-Portail-Client,TransitTrack,phone,
+[TT] Coupure réseau agence de San-Pédro,L'agence ne joint plus le serveur applicatif.,Awa Diallo,network,2,1,Infrastructure et Bases de données,srv-tt-app01,TransitTrack,email,
