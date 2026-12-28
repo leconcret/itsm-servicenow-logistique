@@ -19,11 +19,11 @@ Résultat : **OK** / **KO** / **NT** (non testé). Joindre la capture correspond
 | ID | Exigence | Étapes | Résultat attendu | Bloquant | Résultat |
 |----|----------|--------|------------------|----------|----------|
 | TI01 | §6 | Tester `GET /api/now/table/incident?sysparm_limit=1` dans le REST API Explorer | Code 200 | Oui | |
-| TI02 | §6 | `python scripts/tt_monitor_to_servicenow.py --dry-run --dossier data/outbox_exemple --seuil 0` | Payload affiché, aucun appel API | Oui | |
+| TI02 | §6 | `python scripts/tt_monitor_to_servicenow.py --dry-run --dossier data/outbox_exemple --seuil 0` | Payload affiché, aucun appel API | Oui | **OK** le 28/12/2026 · [capture](../screenshots/08-integration-changement/TI02-script-dry-run.png) · [trace](../screenshots/08-integration-changement/TI02-script-dry-run.txt) |
 | TI03 | §6 | Même commande sans `--dry-run` (variables SN_INSTANCE, SN_USER, SN_PASSWORD définies) | Incident [TT][AUTO] créé, P2, groupe N2, CI TT-Douane-Interface | Oui | |
 | TI04 | RG06 | Relancer le script une 2e fois | Pas de nouvel incident, note de travail ajoutée sur le premier | Oui | |
 | TI05 | §6 | Lancer avec un mauvais mot de passe | Erreur 401 explicite, aucun incident créé | Non | |
-| TI06 | §6 | Dossier d'envoi vide | Message « OK : aucun fichier en retard » | Non | |
+| TI06 | §6 | Dossier d'envoi vide : `--dry-run --dossier "%TEMP%\outbox_vide"` | Message « OK : aucun fichier en retard » | Non | **OK** le 28/12/2026 · [capture](../screenshots/08-integration-changement/TI06-dossier-vide.png) |
 
 ## Tests de bout en bout (processus)
 | ID | Scénario | Résultat attendu | Résultat |
@@ -31,6 +31,12 @@ Résultat : **OK** / **KO** / **NT** (non testé). Joindre la capture correspond
 | TE01 | Incident portail → N1 → escalade N2 → résolution → clôture | Historique complet, SLA respecté | |
 | TE02 | 5 incidents flux douane → problème PRB-A → erreur connue → KB02 | 5 incidents liés, KB publiée | |
 | TE03 | PRB-C → changement normal → approbation → mise en œuvre → revue | Changement clôturé « réussi », problème résolu | |
+
+## Journal d'exécution
+| Date | Environnement | Tests exécutés | Résultat |
+|------|---------------|----------------|----------|
+| 28/12/2026 | Poste Windows 10, Python 3.14.3, sans instance ServiceNow (mode simulation) | TI02, TI06 | 2/2 conformes |
+| Janvier 2027 | Instance développeur ServiceNow | Tests restants | À venir |
 
 ## Procès-verbal
 | Tests bloquants | Conformes | Non conformes | Décision |

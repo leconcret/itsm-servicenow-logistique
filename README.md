@@ -12,9 +12,14 @@ Conception, paramétrage, intégration et recette d'une solution **ITSM sur Serv
 | Analyse du besoin et spécifications fonctionnelles | ✅ Terminé |
 | Jeux de données de test (utilisateurs, groupes, CI, 30 incidents, fichier sFTP) | ✅ Terminé |
 | SLA, problèmes, changement, base de connaissances (conception) | ✅ Terminé |
-| Script d'intégration API REST + sFTP | ✅ Développé et testé en simulation |
+| Script d'intégration API REST + sFTP | ✅ Développé et testé en simulation (tests TI02 et TI06 conformes) |
 | Cahier de recette | ✅ Rédigé |
 | Paramétrage dans ServiceNow, recette, captures, tableau de bord | ⏳ Prévu dès la réouverture des instances développeur ServiceNow (création suspendue par l'éditeur pendant les fêtes, reprise annoncée début janvier 2027) |
+
+## Premier résultat : l'intégration testée en simulation
+Le script de supervision détecte une déclaration douanière restée bloquée sur le dépôt sFTP et prépare l'incident ServiceNow correspondant (priorité, groupe, CI, identifiant anti-doublon). Tests de recette TI02 et TI06 conformes le 28/12/2026.
+
+![Script d'intégration en simulation](screenshots/08-integration-changement/TI02-script-dry-run.png)
 
 ## En 30 secondes
 | Vous cherchez… | Où regarder |
