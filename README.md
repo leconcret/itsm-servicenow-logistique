@@ -73,4 +73,4 @@ End-to-end **ServiceNow ITSM** project for *TransitTrack*, a fictional freight-f
 
 ## Auteur
 **ANON AMONCOU DIOM Sébastien** : 15 ans de responsabilité informatique en transit et logistique · Master 2 BDGL (en cours).
-LinkedIn : _à compléter_ · E-mail : _à compléter_
+E-mail : [leconcret@gmail.com](mailto:leconcret@gmail.com) · Démonstrations vidéo de mes projets : [chaîne YouTube @Guizoleconcret](https://www.youtube.com/@Guizoleconcret)
