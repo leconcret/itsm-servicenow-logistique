@@ -4,7 +4,7 @@
 
 Conception, paramétrage, intégration et recette d'une solution **ITSM sur ServiceNow** pour **TransitTrack**, une application *fictive* de suivi de dossiers de transit (PHP / Python / MySQL) : incidents, problèmes, changements, SLA, base de connaissances, tableau de bord et **intégration automatique par API REST et sFTP**.
 
-> Projet personnel réalisé sur une instance développeur ServiceNow gratuite. Toutes les données (utilisateurs, entreprise, dossiers) sont fictives.
+> Projet personnel conçu pour une instance développeur ServiceNow gratuite. Toutes les données (utilisateurs, entreprise, dossiers) sont fictives.
 
 ## Avancement
 | Phase | État |
@@ -26,25 +26,25 @@ Conception, paramétrage, intégration et recette d'une solution **ITSM sur Serv
 ## Pourquoi ce projet
 Responsable informatique pendant 15 ans dans le transit et la logistique, j'ai assuré le support et l'évolution d'une application de suivi transit, en lien avec les métiers et les prestataires, sans outil ITSM. Ce projet transpose cette expérience dans ServiceNow : chaque incident, problème et changement s'inspire de situations réelles du métier (flux douane, statuts conteneurs, facturation de fin de mois).
 
-## Ce qui a été réalisé
-| Domaine | Réalisation |
-|---------|-------------|
-| Analyse et conception | Spécifications fonctionnelles : acteurs, 7 règles de gestion, flux d'intégration, critères d'acceptation |
-| Fondations | 3 groupes de support (N1, N2, Infra), 10 utilisateurs, rôles ITIL, update set |
-| CMDB | Service TransitTrack, 5 modules, 2 serveurs, carte de dépendances |
-| Incidents | 30 incidents importés + 5 scénarios de bout en bout (portail, escalade, attente, réouverture) |
-| SLA | 5 définitions en heures ouvrées, pause en attente, suivi des dépassements |
-| Problèmes | 3 problèmes, 12 incidents liés, analyse des 5 pourquoi, erreurs connues |
-| Changements | Changement normal avec plans de mise en œuvre, de test et de retour arrière, revue post-implémentation |
-| Intégration | Script Python : contrôle du dépôt sFTP → création d'incident par l'API REST, anti-doublon par `correlation_id`, compte de service dédié |
-| Recette | 8 tests unitaires, 6 tests d'intégration, 3 tests de bout en bout, procès-verbal |
-| Connaissances | 5 articles publiés et réutilisés à la résolution |
-| Pilotage | Tableau de bord : priorités, charge, SLA, CI, résultat des changements |
+## Périmètre du projet
+✅ = livré dans ce dépôt · ⏳ = paramétrage dans ServiceNow prévu en janvier 2027
 
-## Indicateurs (à mettre à jour)
-- Incidents traités : **30+** · Respect des SLA : **__ %** · Résolution au N1 : **__ %**
-- Incidents rattachés à un problème : **12** · Changements réussis : **__ %**
-- Tests de recette conformes : **__ / 17**
+| Domaine | Contenu | État |
+|---------|---------|------|
+| Analyse et conception | Spécifications fonctionnelles : acteurs, 7 règles de gestion, flux d'intégration, critères d'acceptation | ✅ |
+| Fondations | 3 groupes de support (N1, N2, Infra), 10 utilisateurs, rôles ITIL, update set | ✅ données · ⏳ paramétrage |
+| CMDB | Service TransitTrack, 5 modules, 2 serveurs, carte de dépendances | ✅ données · ⏳ paramétrage |
+| Incidents | 30 incidents à importer + 5 scénarios de bout en bout (portail, escalade, attente, réouverture) | ✅ données · ⏳ paramétrage |
+| SLA | 5 définitions en heures ouvrées, pause en attente, suivi des dépassements | ✅ conception · ⏳ paramétrage |
+| Problèmes | 3 problèmes, 12 incidents liés, analyse des 5 pourquoi, erreurs connues | ✅ analyse · ⏳ paramétrage |
+| Changements | Changement normal avec plans de mise en œuvre, de test et de retour arrière, revue post-implémentation | ✅ dossier · ⏳ paramétrage |
+| Intégration | Script Python : contrôle du dépôt sFTP → création d'incident par l'API REST, anti-doublon par `correlation_id`, compte de service dédié | ✅ testé en simulation · ⏳ test réel |
+| Recette | 8 tests unitaires, 6 tests d'intégration, 3 tests de bout en bout, procès-verbal | ✅ cahier rédigé · ⏳ exécution |
+| Connaissances | 5 articles rédigés, à publier et réutiliser à la résolution | ✅ rédaction · ⏳ publication |
+| Pilotage | Tableau de bord : priorités, charge, SLA, CI, résultat des changements | ⏳ |
+
+## Indicateurs
+Ils seront mesurés dans ServiceNow après le paramétrage : respect des SLA, taux de résolution au N1, délai moyen de résolution, incidents rattachés à un problème, changements réussis, tests de recette conformes sur 17.
 
 ## Structure du dépôt
 ```
@@ -69,7 +69,7 @@ ServiceNow (ITSM, SLM, Change, Knowledge, Reports, Import Sets, Update Sets, RES
 ## English summary
 *Status: design, specifications, test data, integration script and test plan completed; ServiceNow configuration scheduled for early January 2027, when ServiceNow reopens new developer instances.*
 
-End-to-end **ServiceNow ITSM** implementation for *TransitTrack*, a fictional freight-forwarding tracking application. The project covers requirements and functional specifications, incident, problem and change management, SLAs based on business hours, a knowledge base, a reporting dashboard, and a **Python integration** that checks an sFTP drop folder and opens incidents through the ServiceNow REST Table API, with de-duplication via `correlation_id`. All configuration was validated against a written test plan (unit, integration and end-to-end tests). It builds on 15 years of IT management experience in transit and logistics.
+End-to-end **ServiceNow ITSM** project for *TransitTrack*, a fictional freight-forwarding tracking application. The project covers requirements and functional specifications, incident, problem and change management, SLAs based on business hours, a knowledge base, a reporting dashboard, and a **Python integration** that checks an sFTP drop folder and opens incidents through the ServiceNow REST Table API, with de-duplication via `correlation_id`. A written test plan (unit, integration and end-to-end tests) will be used to validate the configuration. It builds on 15 years of IT management experience in transit and logistics.
 
 ## Auteur
 **ANON AMONCOU DIOM Sébastien** : 15 ans de responsabilité informatique en transit et logistique · Master 2 BDGL (en cours).
