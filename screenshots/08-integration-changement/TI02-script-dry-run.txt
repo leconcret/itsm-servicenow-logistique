@@ -1,0 +1,15 @@
+[DRY RUN] Incident qui serait créé ou mis à jour :
+  short_description: [TT][AUTO] Flux douane : 1 déclaration(s) non transmise(s)
+  description: Détection automatique par la supervision TransitTrack.
+Fichiers restés dans le dossier d'envoi plus de 0 min :
+- DECL_TR-2026-1182.xml (déposé le 20/12/2026 13:42)
+
+Voir l'article de connaissance KB02 et le problème PRB-A.
+  caller_id: Supervision TransitTrack
+  category: software
+  impact: 2
+  urgency: 1
+  contact_type: monitoring
+  assignment_group: Support Applicatif N2 - TransitTrack
+  cmdb_ci: TT-Douane-Interface
+  correlation_id: TT-DOUANE-FLUX-NOCTURNE
