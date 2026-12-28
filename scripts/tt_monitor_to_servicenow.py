@@ -87,13 +87,13 @@ class ServiceNow:
         r.raise_for_status()
 
 
-def construire_payload(retards):
+def construire_payload(retards, seuil):
     liste = "\n".join(f"- {nom} (déposé le {d:%d/%m/%Y %H:%M})" for nom, d in retards)
     return {
         "short_description": f"[TT][AUTO] Flux douane : {len(retards)} déclaration(s) non transmise(s)",
         "description": (
             "Détection automatique par la supervision TransitTrack.\n"
-            f"Fichiers restés dans le dossier d'envoi plus de {SEUIL_MINUTES} min :\n{liste}\n\n"
+            f"Fichiers restés dans le dossier d'envoi plus de {seuil} min :\n{liste}\n\n"
             "Voir l'article de connaissance KB02 et le problème PRB-A."
         ),
         "caller_id": "Supervision TransitTrack",  # créer cet utilisateur technique dans l'instance
@@ -127,7 +127,7 @@ def main():
         print("OK : aucun fichier en retard, rien à signaler.")
         return
 
-    payload = construire_payload(retards)
+    payload = construire_payload(retards, a.seuil)
     if a.dry_run:
         print("[DRY RUN] Incident qui serait créé ou mis à jour :")
         for k, v in payload.items():
